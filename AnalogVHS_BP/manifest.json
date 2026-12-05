@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Analog VHS Atmosphere",
+    "description": "An original analog horror presentation with surveillance telemetry, lens wobble, and dense archival fog.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/vhs.js",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}

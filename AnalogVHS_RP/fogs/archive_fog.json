@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "analogvhs:archive_fog"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.0,
+        "fog_end": 28.0,
+        "fog_color": "#4B514C",
+        "render_distance_type": "render"
+      },
+      "weather": {
+        "fog_start": 0.0,
+        "fog_end": 20.0,
+        "fog_color": "#353A37",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.08,
+          "uniform": true
+        }
+      }
+    }
+  }
+}
